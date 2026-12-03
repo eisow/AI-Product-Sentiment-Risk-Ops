@@ -37,3 +37,8 @@
 - [ ] 典型案例
 - [ ] 更多场景 Playbook
 - [x] 自动化需求清单
+
+## 联系方式
+- 邮箱：eisow@outlook.com
+- 知乎：https://www.zhihu.com/people/mu-chen-yu-26
+- 领英：www.linkedin.com/in/leo-yang-160266318
